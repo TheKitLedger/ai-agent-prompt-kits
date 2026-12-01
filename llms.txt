@@ -17,6 +17,9 @@ Weekly digest (free): https://fitzs-newsletter.beehiiv.com
 - [Inbox Triage Agent (lite)](samples/inbox-triage-agent/): Sort new email into Action, Later or Needs you, draft short replies, and never send mail. Includes safety rules, a system prompt, and a first-run prompt.
 - [Content Repurposing Desk (lite)](samples/content-repurposing-desk/): Turn one transcript, blog post or set of notes into a short set of X posts, in the owner's voice, with no invented facts.
 - [Ship-Ready Review Agent (lite)](samples/ship-ready-review-agent/): A secrets-and-config first pass before a vibe-coded app gets a public URL. Returns evidence and paste-ready fix prompts. Does not push, deploy, or rotate credentials.
+- [Get Paid Desk (lite)](samples/get-paid-desk/): Chase overdue invoices with short polite drafts in the owner's voice. Never sends, takes payment or marks anything paid.
+- [Review Reply Desk (lite)](samples/review-reply-desk/): Draft calm, specific replies to public reviews from job notes. Never posts, and never invents facts.
+- [Agent Permission Guard (lite)](samples/agent-permission-guard/): A risk map of what an AI agent could do, and rules that make it ask first. Writes recommendations only.
 
 ## Full paid kits
 
