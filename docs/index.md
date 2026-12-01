@@ -48,6 +48,7 @@ The [Safe AI inbox settings checklist](https://thekitledger.github.io/ai-agent-p
 
 - [Making Tax Digital for Income Tax from April 2027](https://thekitledger.github.io/ai-agent-prompt-kits/set-aside-uk/guides/mtd-april-2027.html): who is in, the £30,000 threshold, and the quarterly dates. Not tax advice, and not Making Tax Digital software.
 - [Trading allowance: £1,000 now, £3,000 from 6 April 2027](https://thekitledger.github.io/ai-agent-prompt-kits/set-aside-uk/guides/trading-allowance-2027.html): what still applies in 2026/27, and what the 28 October 2026 policy paper changes from 6 April 2027.
+- [31 January 2027: Self Assessment deadline and payments on account](https://thekitledger.github.io/ai-agent-prompt-kits/set-aside-uk/guides/31-january-2027-payments-on-account.html): what is due, who must make payments on account, how to reduce them, and the late-payment penalties. Not tax advice.
 
 ## FAQ
 
